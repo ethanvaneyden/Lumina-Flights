@@ -1,0 +1,41 @@
+# --- Sensitive / configuration -------------------------------------------------
+# Database credentials and API secrets – never commit these.
+config.php
+
+# --- Generated / runtime -------------------------------------------------------
+# Cached JSON responses created by your API (PlanesService, AirportsService)
+cache/
+
+# PHP Composer (if you ever use it)
+vendor/
+composer.lock
+
+# --- Editor & IDE files --------------------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Operating system ----------------------------------------------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# --- Temporary & log files -----------------------------------------------------
+*.log
+*.tmp
+*.swp
+*.bak
+
+# --- PA-specific ignores (adjust if needed) ------------------------------------
+# If you keep test scripts or personal notes, exclude them too
+tests/
+__pycache__/
+*.zip
