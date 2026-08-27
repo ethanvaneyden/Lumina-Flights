@@ -1,7 +1,7 @@
 <?php
 //Ethan Van Eyden
 //u25260244
-require_once "config.php";
+require_once "database.php";
 header('Content-Type: application/json');
 /**
  * Handles routing and processing of POST requests
@@ -328,8 +328,8 @@ class PlanesService
             'model',
             'manufacturer',
             'classes',
-            'max_range_km', 
-            'max_cargo_kg', 
+            'max_range_km',
+            'max_cargo_kg',
             'max_speed_kmh'
         ];
 
