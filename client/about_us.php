@@ -3,11 +3,26 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>About Us</title>
+    <title>Lumina Flights | Aircraft Database & Aviation Information</title>
+    <meta name="description" content="Lumina Flights is an aviation information platform for exploring aircraft, comparing specifications, discovering aeroplanes, and tracking your favourite aircraft.">
+    <meta name="author" content="Ethan Van Eyden">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://luminaflights.com/about_us.php"> <!-- Open Graph -->
+    <meta property="og:title" content="Lumina Flights | Aircraft Database & Aviation Information">
+    <meta property="og:description" content="Explore aircraft specifications, compare aeroplanes, search aviation data, and keep track of your favourite aircraft with Lumina Flights.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luminaflights.com/about_us.php">
+    <meta property="og:image" content="https://luminaflights.com/img/About_Us.png">
+    <meta property="og:site_name" content="Lumina Flights"> <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lumina Flights | Aircraft Database & Aviation Information">
+    <meta name="twitter:description" content="Explore aircraft specifications, compare aeroplanes, and discover aviation information with Lumina Flights.">
+    <meta name="twitter:image" content="https://luminaflights.com/img/About_Us.png"> <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.png"> <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/about_us.css">
+    <link rel="stylesheet" href="css/about_us.css"> <!-- Font -->
     <link href="https://fonts.cdnfonts.com/css/aleo" rel="stylesheet">
-
 </head>
 
 <body>
